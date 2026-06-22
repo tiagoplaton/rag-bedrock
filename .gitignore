@@ -1,0 +1,15 @@
+﻿# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Lambda packages
+lambdas/ingest/pypdf/
+lambdas/ingest/pypdf-6.13.3.dist-info/
+lambdas/ingest/package.zip
+lambdas/query/package.zip
+
+# Python
+__pycache__/
+*.pyc
